@@ -24,4 +24,6 @@ Bring us the problem. We split it into parallel threads of work, run them at the
 - Working software every sprint, not just at the end.
 
 ### Get in touch
-[sidalta.com](https://sidalta.com) · [contact@sidalta.com](mailto:contact@sidalta.com) · [LinkedIn](https://www.linkedin.com/company/sidaltaofficial/) · [YouTube](https://www.youtube.com/@sidaltaofficial) · [X](https://x.com/sidaltaofficial)
+[sidalta.com](https://sidalta.com) · [contact@sidalta.com](mailto:contact@sidalta.com)
+
+[LinkedIn](https://www.linkedin.com/company/sidaltaofficial/) · [X](https://x.com/sidaltaofficial) · [Instagram](https://www.instagram.com/sidaltaofficial/) · [Facebook](https://www.facebook.com/profile.php?id=61597277741923) · [YouTube](https://www.youtube.com/@sidaltaofficial) · [TikTok](https://www.tiktok.com/@sidaltaofficial)
